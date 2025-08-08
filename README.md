@@ -22,32 +22,9 @@
 ## 功能特色
 
 - **零依賴**：僅需 NumPy；執行期不額外安裝任何機器學習框架
-- **單元測試覆蓋**：每個演算法皆附 `pytest` 測例與梯度檢查
-- **Sphinx 文件**：API 自動化生成功能可選
-- **CI/CD**：GitHub Actions 針對 lint / type check / test 全流程把關
 - **可擴充**：模組化 Layer / Optimizer 介面，方便加新模型
 
 ---
-
-## 安裝與啟動
-
-```bash
-# 1. 取得程式碼
-git clone https://github.com/your-username/ai-from-scratch.git
-cd ai-from-scratch
-
-# 2. 建立與啟用虛擬環境（任選）
-python -m venv .venv && source .venv/bin/activate   # Windows 改用 .venv\Scripts\activate
-
-# 3. 安裝執行期依賴
-pip install -r requirements.txt
-
-# 4. （可選）安裝開發／測試工具
-pip install -e .[dev]
-
-# 5. 執行最小驗證
-python -m src.examples.mnist_mlp
-```
 
 ---
 
@@ -55,17 +32,17 @@ python -m src.examples.mnist_mlp
 
 ```markdown
 ai-from-scratch/
-├── src/               ← 主要程式碼包
-│   ├── linalg/        ← 線性代數封裝
-│   ├── layers/        ← 神經網路層 (Dense, Conv, ...)
-│   ├── optim/         ← 優化器 (SGD, Adam, ...)
-│   ├── models/        ← 高階模型封裝
-│   └── datasets/      ← 資料前處理與載入器
-├── tests/             ← pytest 測例
-├── examples/          ← 範例腳本 (mnist_mlp.py 等)
-├── docs/              ← Sphinx 文件（可選）
-├── requirements.txt   ← 執行期依賴（僅 NumPy）
-├── pyproject.toml     ← 專案與工具設定
+├── src/ ← 主要程式碼包
+│ ├── linalg/ ← 線性代數封裝
+│ ├── layers/ ← 神經網路層 (Dense, Conv, ...)
+│ ├── optim/ ← 優化器 (SGD, Adam, ...)
+│ ├── models/ ← 高階模型封裝
+│ └── datasets/ ← 資料前處理與載入器
+├── tests/ ← pytest 測例
+├── examples/ ← 範例腳本 (mnist_mlp.py 等)
+├── docs/ ← Sphinx 文件（可選）
+├── requirements.txt ← 執行期依賴（僅 NumPy）
+├── pyproject.toml ← 專案與工具設定
 └── .gitignore
 ```
 
@@ -75,7 +52,7 @@ ai-from-scratch/
 
 | 里程碑          | 內容                                     | 進度 |
 | --------------- | ---------------------------------------- | ---- |
-| **Week 0**      | 專案骨架、CI、開發規範                   | ✅   |
+| **Week 0**      | 專案骨架、開發規範                       | ✅   |
 | **Weeks 1-2**   | `linalg/` 基礎 + 手寫梯度驗證            | ⬜   |
 | **Weeks 3-5**   | 線性 / Logistic Regression、K-Means、PCA | ⬜   |
 | **Weeks 6-9**   | 前饋式神經網路層與訓練迴圈               | ⬜   |
